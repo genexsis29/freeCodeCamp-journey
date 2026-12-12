@@ -33,3 +33,11 @@ This folder contains my code templates, laboratory debugging exercises, and note
   * Developed a semantically structured recipe layout focusing on content hierarchy and text formatting.
   * Practiced structural layout groupings to present multi-step information cleanly.
   * *The Engineering Connection:* Organizing nested lists and instructional data is key to building intuitive data presentation layouts for complex applications later on.
+
+### 📅 December 12, 2026
+1. **HTML Fundamentals (Theory)**
+   * **Div Elements (`<div>`):** Learned how to use generic container elements to group related content for layout and styling.
+   * **IDs & Classes:** Understood the difference between unique `id` attributes (for targeting single elements) and reusable `class` attributes (for styling multiple elements).
+   * **HTML Entities:** Learned how to display reserved characters and special symbols safely (such as `&lt;`, `&gt;`, and `&amp;`) without breaking HTML syntax.
+   * **Script Element (`<script>`):** Explored how to embed JavaScript or link external `.js` files using the `src` attribute to add interactivity to web pages.
+   * **Why this matters for Cybersecurity:** Understanding HTML entities and `<script>` tags is essential for preventing **Cross-Site Scripting (XSS)** attacks, where malicious scripts are injected into unescaped web inputs.
